@@ -1,4 +1,5 @@
 /File/
-/WEBPAGE/
+/WEBPAGE/*
+!/WEBPAGE/index.html
 node_modules/
 *.log
